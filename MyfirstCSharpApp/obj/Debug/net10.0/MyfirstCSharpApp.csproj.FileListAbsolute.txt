@@ -1,0 +1,14 @@
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/bin/Debug/net10.0/MyfirstCSharpApp
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/bin/Debug/net10.0/MyfirstCSharpApp.deps.json
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/bin/Debug/net10.0/MyfirstCSharpApp.runtimeconfig.json
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/bin/Debug/net10.0/MyfirstCSharpApp.dll
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/bin/Debug/net10.0/MyfirstCSharpApp.pdb
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.AssemblyInfoInputs.cache
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.AssemblyInfo.cs
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.csproj.CoreCompileInputs.cache
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.dll
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/refint/MyfirstCSharpApp.dll
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.pdb
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/MyfirstCSharpApp.genruntimeconfig.cache
+/Users/zeynep/Desktop/MyFirstCSharpApp/MyfirstCSharpApp/obj/Debug/net10.0/ref/MyfirstCSharpApp.dll
